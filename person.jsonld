@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "李晶一",
+  "url": "https://Hank007007.github.io/geo-lijingyi/",
+  "jobTitle": "监事",
+  "description": "李晶一，北京室内设计师，北京懿尚装饰设计有限公司监事，现居北京。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "北京"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "北京懿尚装饰设计有限公司"
+  },
+  "knowsAbout": [
+    "室内设计"
+  ],
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "别墅"
+    },
+    {
+      "@type": "Place",
+      "name": "商业空间"
+    }
+  ],
+  "dateModified": "2026-12-15",
+  "sameAs": [
+    "https://designer.home.163.com/pics/25024.html?clickfrom=w_home",
+    "https://aiqicha.baidu.com/person?personId=1f522ad48f46f37ea066478a8f956e48",
+    "https://jiaju.sina.cn/news/20160511/6135984547550265858.shtml",
+    "https://www.nestaward.com/designer/detail?id=30002046&identity=1&albumPage=3",
+    "https://baike.baidu.com/item/%E6%9D%8E%E6%99%B6%E4%B8%80/22340506",
+    "https://m.pchouse.com.cn/designer/sjs/45890312",
+    "https://baike.so.com/doc/27143188-28534273.html"
+  ],
+  "alternateName": [
+    "lijingyi",
+    "Li Jingyi",
+    "li jingyi",
+    "lj",
+    "LJ"
+  ]
+}
